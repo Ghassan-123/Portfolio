@@ -1,6 +1,6 @@
 import {
     Code, BrainCircuit, Eye, MessageSquareText, LineChart, PenTool,
-    Server, Smartphone, Cpu, GitBranch, Binary,
+    Server, Smartphone, Cpu, GitBranch, Binary, Shield,
 } from 'lucide-react';
 
 // `tag` links a skill to project tags, so each card can show how many projects use it.
@@ -63,7 +63,8 @@ export const skillsData = {
     ],
     familiar: [
         { id: 'laravel', tag: 'Laravel', name: 'Laravel & REST APIs', icon: <Server size={20} /> },
-        { id: 'fastapi', name: 'FastAPI', icon: <Server size={20} /> },
+        { id: 'fastapi', name: 'FastAPI & Flask', icon: <Server size={20} /> },
+        { id: 'cyber', tag: 'Cybersecurity', name: 'SOC Triage & Pentesting', icon: <Shield size={20} /> },
         { id: 'algo', tag: 'Algorithms', name: 'Algorithms, Search & Parallel Computing', icon: <Binary size={20} /> },
         { id: 'flutter', tag: 'Mobile', name: 'Flutter & Mobile', icon: <Smartphone size={20} /> },
         { id: 'realtime', name: 'WebSockets & Socket.IO', icon: <Cpu size={20} /> },
@@ -72,9 +73,9 @@ export const skillsData = {
     ],
     // Tech chips, shown in the animated marquee.
     stack: [
-        'Python', 'PyTorch', 'TensorFlow', 'YOLO', 'TensorRT', 'OpenCV', 'scikit-learn', 'XGBoost',
-        'LightGBM', 'MLflow', 'ChromaDB', 'Ollama', 'Vosk', 'React 19', 'JavaScript', 'TypeScript',
-        'Vite', 'Tailwind CSS', 'Zustand', 'Leaflet', 'Three.js', 'Electron', 'Laravel', 'FastAPI',
-        'Node.js', 'Socket.IO', 'Flutter', 'Kotlin', 'C#', 'C++', 'MPI', 'Figma', 'Canva',
+        'Python', 'PyTorch', 'TensorFlow', 'YOLO', 'TensorRT', 'OpenCV', 'MediaPipe', 'ONNX Runtime', 'SigLIP 2',
+        'scikit-learn', 'XGBoost', 'LightGBM', 'MLflow', 'ChromaDB', 'Ollama', 'Vosk', 'React 19', 'JavaScript',
+        'TypeScript', 'Vite', 'Tailwind CSS', 'Zustand', 'Leaflet', 'Three.js', 'Electron', 'Laravel', 'FastAPI',
+        'Flask', 'Gradio', 'Node.js', 'Socket.IO', 'Flutter', 'Kotlin', 'Capacitor', 'C#', 'C++', 'MPI', 'Figma', 'Canva',
     ],
 };

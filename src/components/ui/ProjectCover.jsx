@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import { BrainCircuit, Eye, MessageSquareText, Code, Smartphone, PenTool, Gamepad2, Box, LineChart, Server, Binary } from 'lucide-react';
+import { BrainCircuit, Eye, MessageSquareText, Code, Smartphone, PenTool, Gamepad2, Box, LineChart, Server, Binary, Shield } from 'lucide-react';
 
 const ICONS = {
     'Computer Vision': Eye,
     'LLM & NLP': MessageSquareText,
     'Machine Learning': LineChart,
+    Cybersecurity: Shield,
     AI: BrainCircuit,
     React: Code,
     Mobile: Smartphone,

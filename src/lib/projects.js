@@ -20,5 +20,5 @@ export const stats = {
 };
 
 /** All filter tags, in a sensible display order. */
-export const TAG_ORDER = ['AI', 'Computer Vision', 'LLM & NLP', 'Machine Learning', 'React', 'Laravel', 'Mobile', 'Game', 'Design', 'Simulation', 'Algorithms'];
+export const TAG_ORDER = ['AI', 'Computer Vision', 'LLM & NLP', 'Machine Learning', 'Cybersecurity', 'React', 'Laravel', 'Mobile', 'Game', 'Design', 'Simulation', 'Algorithms'];
 export const allTags = TAG_ORDER.filter((t) => projects.some((p) => p.tags.includes(t)));

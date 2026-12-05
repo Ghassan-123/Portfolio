@@ -558,6 +558,230 @@
     "roleAr": "مشروع لشخصين: تصميم جميع القواعد الضبابية وتطبيقها على اللعبة، وبناء العرض الحي لدوال الانتماء."
   },
   {
+    "id": "whatsapp-sticker-finder",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Sticker Finder: Bilingual Semantic Search & Android Keyboard",
+    "titleAr": "باحث الملصقات: بحث دلالي ثنائي اللغة ولوحة مفاتيح Android",
+    "shortDescEn": "Search your WhatsApp stickers by describing them in English or Arabic using SigLIP 2 and OCR—on PC or directly inside WhatsApp via a custom offline Android keyboard.",
+    "shortDescAr": "ابحث في ملصقات واتساب بوصفها بالعربية أو الإنجليزية عبر SigLIP 2 وOCR، على الحاسوب أو مباشرة داخل واتساب عبر لوحة مفاتيح Android تعمل دون إنترنت.",
+    "detailedDescEn": "Sticker Finder indexes your local WhatsApp sticker collection completely offline using SigLIP 2 multimodal embeddings paired with bilingual Arabic and English OCR for text written inside stickers. On PC, a Python pipeline syncs stickers over ADB, runs batched inference and serves a Gradio web gallery.\n\nOn Android, a native Kotlin + Jetpack Compose app bundles quantized ONNX models (114 MB w8 vision with 1.000 cosine fidelity and 295 MB w8g8 text validated on 1,150 real stickers) alongside PaddleOCR v3. Its custom Android InputMethodService keyboard searches as you type in WhatsApp, sends the chosen animated or static sticker via InputConnectionCompat, erases the search text and returns to your regular keyboard.",
+    "detailedDescAr": "يفهرس Sticker Finder مكتبة ملصقات واتساب محلياً دون إنترنت باستخدام تضمينات SigLIP 2 متعددة الوسائط مع قراءة النصوص (OCR) بالعربية والإنجليزية داخل الملصقات. وعلى الحاسوب يسحب سكربت Python الملصقات عبر ADB ويشغّل واجهة بحث Gradio.\n\nأما على Android فيضم تطبيق Kotlin وJetpack Compose نماذج ONNX مضغوطة (w8 للصور بحجم 114 ميجابايت وتطابق جيب تمام 1.000، وw8g8 للنصوص بحجم 295 ميجابايت مختبَرة على 1,150 ملصقاً حقيقياً) مع PaddleOCR v3. وتبحث لوحة المفاتيح المخصصة مباشرة أثناء الكتابة في واتساب، وترسل الملصق الحقيقي ثم تحذف نص البحث وتعود للوحة المفاتيح السابقة تلقائياً.",
+    "highlightsEn": [
+      "SigLIP 2 visual-semantic search boosted by normalized Arabic/English OCR",
+      "Custom Android InputMethodService keyboard that sends real .webp stickers in WhatsApp",
+      "Quantized ONNX Runtime Android + PaddleOCR v3 models running 100% on-device",
+      "Incremental SHA-1 indexing on PC (Gradio + ADB) and background service on Android"
+    ],
+    "highlightsAr": [
+      "بحث بصري دلالي بـ SigLIP 2 معزز بقراءة النصوص العربية والإنجليزية",
+      "لوحة مفاتيح Android مخصصة ترسل ملصقات .webp حقيقية داخل واتساب",
+      "تشغيل كامل على الجهاز عبر ONNX Runtime Android وPaddleOCR v3",
+      "فهرسة تزايدية على الحاسوب عبر Gradio وADB وخدمة خلفية على الهاتف"
+    ],
+    "roleEn": "Solo project: SigLIP 2 + OCR pipeline, ONNX quantization & validation, Gradio app, native Kotlin app and IME keyboard.",
+    "roleAr": "مشروع فردي: خط معالجة SigLIP 2 وOCR، وضغط ONNX والتحقق منه، وواجهة Gradio، وتطبيق Kotlin ولوحة المفاتيح.",
+    "tags": [
+      "AI",
+      "Computer Vision",
+      "LLM & NLP",
+      "Mobile"
+    ],
+    "tech": [
+      "Kotlin",
+      "Python",
+      "SigLIP 2",
+      "ONNX Runtime",
+      "PaddleOCR",
+      "EasyOCR",
+      "Jetpack Compose",
+      "Gradio",
+      "PyTorch"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "musical-camera",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Musical Camera: Offline AR Hand-Tracked Instruments",
+    "titleAr": "الكاميرا الموسيقية: خمس آلات باليدين دون إنترنت",
+    "shortDescEn": "Play piano, violin, guitar, drums and trumpet in front of any camera with fully offline MediaPipe hand tracking, AudioWorklet tap/breath sensing and Tone.js.",
+    "shortDescAr": "اعزف البيانو والكمان والغيتار والطبول والبوق أمام الكاميرا بتتبع يدين محلي عبر MediaPipe وكشف النقر والنفخ بـ AudioWorklet وTone.js.",
+    "detailedDescEn": "Musical Camera turns a webcam or phone camera into five playable instruments with zero cloud calls. MediaPipe HandLandmarker runs locally from bundled WASM alongside locally hosted instrument sample banks and fonts, with a strict Content Security Policy blocking external requests.\n\nPiano supports both Air mode (3D finger-bend detection) and Table mode (an AudioWorklet hears physical desk taps for near-zero impact latency while camera frames identify which fingertip struck). Violin maps left-hand pitch selection to right-hand bow velocity; Guitar pairs chord selection with 6-string strumming; Drums track downward strikes across 6 pads; and Trumpet combines harmonic registers, 3-finger valve shifts and microphone breath sensing.",
+    "detailedDescAr": "تحوّل الكاميرا الموسيقية أي كاميرا ويب أو هاتف إلى خمس آلات موسيقية دون أي اتصال سحابي. يعمل MediaPipe HandLandmarker محلياً عبر حزم WASM مدمجة مع عينات صوتية وخطوط محلية بالكامل وسياسة أمان تمنع الطلبات الخارجية.\n\nيدعم البيانو وضع الهواء (قياس انحناء الأصابع ثلاثي الأبعاد) ووضع الطاولة (AudioWorklet يلتقط صوت النقر الفعلي بينما تحدد الكاميرا الإصبع). ويجمع الكمان بين اختيار النغمة وحركة القوس، والغيتار بين الكوردات وعبور الأوتار الستة، والطبول بين ضربات ست منصات، والبوق بين الصمامات الثلاثة واستشعار النفخ بالميكروفون.",
+    "highlightsEn": [
+      "Five instruments: Piano (Air & Table tap modes), Violin, Guitar, Drums and Trumpet",
+      "100% offline: bundled MediaPipe WASM, sample banks and Capacitor 8 Android APK",
+      "Custom Web Audio AudioWorklet for acoustic tap onset and trumpet breath sensing",
+      "Vitest unit suite covering gesture thresholds, tap matching and instrument logic"
+    ],
+    "highlightsAr": [
+      "خمس آلات: بيانو (وضع الهواء والطاولة) وكمان وغيتار وطبول وبوق",
+      "عمل كامل دون إنترنت مع MediaPipe WASM وعينات محلية وحزمة Android عبر Capacitor 8",
+      "AudioWorklet مخصص لكشف نقرات الطاولة والنفخ عبر الميكروفون",
+      "اختبارات Vitest تغطي عتبات الإيماءات ومطابقة النقر ومنطق الآلات"
+    ],
+    "roleEn": "Solo project: TypeScript gesture engine, 5 instrument modules, AudioWorklet DSP and Capacitor Android build.",
+    "roleAr": "مشروع فردي: محرك الإيماءات بـ TypeScript، ووحدات الآلات الخمس، ومعالجة AudioWorklet وبناء Android.",
+    "tags": [
+      "AI",
+      "Computer Vision",
+      "Mobile"
+    ],
+    "tech": [
+      "TypeScript",
+      "MediaPipe",
+      "Tone.js",
+      "AudioWorklet",
+      "Capacitor",
+      "Vite",
+      "Vitest"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "soc-intrusion-triage",
+    "featured": false,
+    "type": "team",
+    "year": "2026",
+    "titleEn": "Multi-Dataset SOC Intrusion Triage & Assistant",
+    "titleAr": "نظام فرز هجمات الشبكة ومساعد محلل الأمن السيبراني",
+    "shortDescEn": "An ML intrusion-triage pipeline across CIC-IDS2017 and UNSW-NB15 that enriches alerts with severity scores, MITRE ATT&CK techniques and response playbooks inside Gradio and Streamlit apps.",
+    "shortDescAr": "نظام تعلم آلي لفرز تدفقات الشبكة عبر CIC-IDS2017 وUNSW-NB15 يثري التنبيهات بمستوى الخطورة وتقنيات MITRE ATT&CK وخطط الاستجابة ضمن واجهتي Gradio وStreamlit.",
+    "detailedDescEn": "Built to reduce SOC analyst alert fatigue, this pipeline harmonizes 7 shared flow features across CIC-IDS2017 (100,000 uniformly sampled flows) and UNSW-NB15 (257,673 flows). A Random Forest detector reached 0.891 test F1 (0.949 CIC, 0.887 UNSW), then was hardened with duplicate-free splits, validation probability calibration, a UNSW specialist model and family abstention (Unknown) when confidence is low.\n\nEach alert is scored by probability, impact and feature-deviation evidence (99.7% real attacks in CRITICAL vs 13.5% in LOW), mapped to MITRE ATT&CK (68.4% mapped; Generic left unmapped intentionally) and matched to 7 SOC playbooks (82.5% true-family fit). Two interfaces expose the workflow: a 6-tab Gradio assistant in Colab and a standalone Streamlit app with counterfactual probability-drop charts.",
+    "detailedDescAr": "صُمم لتقليل إرهاق محللي مراكز العمليات الأمنية (SOC)، حيث يوحّد 7 ميزات تدفق مشتركة بين مجموعتي CIC-IDS2017 (100,000 تدفق) وUNSW-NB15 (257,673 تدفقاً). حقق نموذج Random Forest نتيجة F1 بلغت 0.891، ثم عُزّز بتقسيم خالٍ من التكرار ومعايرة الاحتمالات ونموذج متخصص لـ UNSW والامتناع عن التخمين عند انخفاض الثقة.\n\nيُقيَّم كل تنبيه حسب الاحتمال والأثر والدليل الإحصائي (99.7% هجمات حقيقية في CRITICAL مقابل 13.5% في LOW)، ويُربط بتقنيات MITRE ATT&CK و7 خطط استجابة (توافق 82.5%)، مع واجهة Gradio من 6 تبويبات وتطبيق Streamlit مستقل.",
+    "highlightsEn": [
+      "Harmonized CIC-IDS2017 + UNSW-NB15 detection (0.891 test F1) with leak-free calibration",
+      "Severity formula yielding 99.7% true attacks in CRITICAL and 95.2% in HIGH",
+      "MITRE ATT&CK mapping and similarity-ranked SOC playbooks (82.5% true-family fit)",
+      "6-tab Gradio SOC Assistant and standalone Streamlit app supporting CSV/JSON/text logs"
+    ],
+    "highlightsAr": [
+      "كشف موحّد عبر CIC-IDS2017 وUNSW-NB15 بنتيجة F1 0.891 مع معايرة خالية من التسرب",
+      "حساب خطورة حقق 99.7% هجمات حقيقية في المستوى الحرج و95.2% في العالي",
+      "ربط مع MITRE ATT&CK وترتيب خطط الاستجابة بنسبة توافق 82.5%",
+      "مساعد Gradio من 6 تبويبات وتطبيق Streamlit مستقل يدعم CSV وJSON"
+    ],
+    "roleEn": "Team A contributor: ML triage pipeline, Gradio/Streamlit SOC assistants, evaluation checks and final presentation.",
+    "roleAr": "عضو في الفريق A: خط معالجة التعلم الآلي، ومساعدا Gradio وStreamlit، والاختبارات والعرض النهائي.",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Cybersecurity"
+    ],
+    "tech": [
+      "Python",
+      "scikit-learn",
+      "Gradio",
+      "Streamlit",
+      "Pandas",
+      "MITRE ATT&CK",
+      "CIC-IDS2017",
+      "UNSW-NB15"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "smartdesk-ai-triage",
+    "featured": false,
+    "type": "team",
+    "year": "2026",
+    "titleEn": "SmartDesk: Local AI Support-Ticket Triage",
+    "titleAr": "SmartDesk: فرز تذاكر الدعم الفني بالذكاء الاصطناعي محلياً",
+    "shortDescEn": "An offline Flask + scikit-learn support desk that classifies tickets with confidence scores, enforces deterministic urgency rules and displays urgent issues first.",
+    "shortDescAr": "منصة دعم فني محلية بـ Flask وscikit-learn تصنف التذاكر مع نسبة الثقة، وتطبّق قواعد أولوية حتمية، وتعرض التذاكر العاجلة أولاً.",
+    "detailedDescEn": "Built during the EARTech Information Technology internship, SmartDesk keeps all ticket data and ML inference 100% local. Users submit a subject and description through the web UI; a Flask API validates strict payload bounds, runs a TF-IDF (unigrams + bigrams) Logistic Regression classifier across access, billing and technical categories, applies word-boundary urgency rules (avoiding substring false positives like \"download\" vs \"down\"), and persists tickets in SQLite.\n\nThe project includes a documented model card (0.632 5-fold CV accuracy on the 36-ticket synthetic dataset), 17 passing Python unittest checks, a Postman collection, and a 28/28 Day-4 fresh-clone regression suite verifying API validation, priority ordering and DOM/network XSS safety.",
+    "detailedDescAr": "طُوّر خلال التدريب في EARTech، ويبقي SmartDesk جميع البيانات والاستدلال محلياً بالكامل. يتحقق خادم Flask من المدخلات، ويشغّل مصنف TF-IDF + Logistic Regression لتصنيف التذاكر إلى access أو billing أو technical مع نسبة الثقة، ثم يطبّق قواعد أولوية قائمة على حدود الكلمات لتفادي الأخطاء، ويحفظ التذاكر في SQLite مرتبة من العاجل للأحدث.\n\nيتضمن المشروع بطاقة تقييم موثقة للنموذج، و17 اختباراً آلياً ناجحاً بـ unittest، و28 حالة اختبار تراجعي ناجحة تغطي التحقق من الواجهة البرمجية والحماية من XSS.",
+    "highlightsEn": [
+      "100% offline TF-IDF + Logistic Regression ticket classifier with confidence scores",
+      "Word-boundary regex urgency engine sorting urgent tickets above normal ones",
+      "17 automated unittest cases plus 28/28 Day-4 fresh-clone regression checks",
+      "XSS-safe literal rendering verified via DOM and browser network inspection"
+    ],
+    "highlightsAr": [
+      "مصنف محلي بالكامل بتقنية TF-IDF وLogistic Regression مع درجة الثقة",
+      "محرك أولوية بحدود الكلمات يرتب التذاكر العاجلة في الأعلى",
+      "17 اختباراً آلياً ناجحاً إضافة إلى 28 حالة اختبار تراجعي موثقة",
+      "عرض آمن للنصوص يمنع XSS موثق بفحص DOM والشبكة"
+    ],
+    "roleEn": "EARTech IT internship contributor across collaborative build, testing and validation.",
+    "roleAr": "مساهم في مشروع التدريب في EARTech عبر التطوير التعاوني والاختبار والتحقق.",
+    "tags": [
+      "AI",
+      "Machine Learning"
+    ],
+    "tech": [
+      "Python",
+      "Flask",
+      "SQLite",
+      "scikit-learn",
+      "JavaScript",
+      "unittest",
+      "Postman"
+    ],
+    "mainImg": "projects/smartdesk-ai-triage/01.webp",
+    "gallery": [
+      "projects/smartdesk-ai-triage/01.webp",
+      "projects/smartdesk-ai-triage/02.webp",
+      "projects/smartdesk-ai-triage/03.webp"
+    ],
+    "video": ""
+  },
+  {
+    "id": "pentest-reports",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Black-Box Penetration Testing Reports",
+    "titleAr": "تقارير اختبار الاختراق الصندوق الأسود",
+    "shortDescEn": "Formal black-box penetration test reports covering web exploitation, lateral movement, Linux privilege escalation and remediation guidance.",
+    "shortDescAr": "تقارير اختبار اختراق رسمية توثق استغلال تطبيقات الويب والحركة الجانبية ورفع الصلاحيات على Linux مع توصيات المعالجة.",
+    "detailedDescEn": "A series of professional offensive security assessment reports written against isolated training targets. The flagship 12-page report on Oopsie (MegaCorp Automotive Repair Management System) documents a complete four-stage compromise from unauthenticated reconnaissance to root access without memory-corruption exploits.\n\nThe documented chain links an Insecure Direct Object Reference (IDOR) leaking an administrator Access ID, session-cookie manipulation unlocking an admin upload page, unrestricted PHP web-shell upload for remote code execution as www-data, plaintext database credential reuse pivoting to user robert, and a PATH hijack against a custom SUID bugtracker binary—paired with risk ratings and concrete remediation steps. Companion writeups cover HTB Archetype as well as Redis, SMB and SQL labs.",
+    "detailedDescAr": "سلسلة تقارير احترافية لتقييم أمني على بيئات تدريبية معزولة. يوثق التقرير الرئيسي من 12 صفحة (Oopsie) اختراقاً كاملاً من أربع مراحل وصولاً إلى صلاحيات root: استغلال ثغرة IDOR لتسريب معرّف المسؤول، وتزوير ملف تعريف الارتباط للوصول إلى صفحة الرفع، ورفع غلاف PHP لتنفيذ أوامر عن بُعد، وإعادة استخدام كلمة مرور قاعدة البيانات للانتقال الجانبي، واستغلال PATH hijack في ملف SUID مخصص، مع جدول مخاطر وتوصيات معالجة. وتشمل التقارير المرافقة HTB Archetype ومختبرات Redis وSMB وSQL.",
+    "highlightsEn": [
+      "Full 12-page Oopsie penetration test report with executive summary and risk matrix",
+      "End-to-end attack chain: IDOR → cookie forgery → file upload RCE → SUID PATH hijack",
+      "Actionable remediation table mapping every vulnerability to defensive fixes",
+      "Additional lab reports covering HTB Archetype, Redis, SMB and SQL exploitation"
+    ],
+    "highlightsAr": [
+      "تقرير اختبار اختراق متكامل من 12 صفحة مع ملخص تنفيذي ومصفوفة مخاطر",
+      "سلسلة استغلال كاملة: IDOR ← تزوير الجلسة ← رفع ملف RCE ← استغلال SUID PATH",
+      "جدول معالجة عملي يربط كل ثغرة بالإصلاح الأمني المناسب",
+      "تقارير إضافية تشمل HTB Archetype ومختبرات Redis وSMB وSQL"
+    ],
+    "roleEn": "Sole author: reconnaissance, exploitation, evidence capture and formal PDF/DOCX reporting.",
+    "roleAr": "المؤلف الوحيد: الاستطلاع والاستغلال وتوثيق الأدلة وإعداد التقارير الرسمية.",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "tech": [
+      "Nmap",
+      "Burp Suite",
+      "Netcat",
+      "Linux PrivEsc",
+      "PHP",
+      "SQL",
+      "SMB"
+    ],
+    "mainImg": "projects/pentest-reports/01.webp",
+    "gallery": [
+      "projects/pentest-reports/01.webp",
+      "projects/pentest-reports/02.webp",
+      "projects/pentest-reports/03.webp"
+    ],
+    "video": ""
+  },
+  {
     "id": "valuable-offers",
     "featured": false,
     "type": "client",
@@ -879,6 +1103,210 @@
       "projects/mafia/03.webp",
       "projects/mafia/04.webp"
     ],
+    "video": ""
+  },
+  {
+    "id": "morse-code-trainer",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Morse Code Trainer",
+    "titleAr": "مدرّب شيفرة مورس",
+    "shortDescEn": "A tactile one-button Morse code trainer modelled on a pocket Morse tree device: tap for a dot, hold for a dash, and watch letters light up along the tree.",
+    "shortDescAr": "مدرّب تفاعلي لشيفرة مورس بزر واحد على نمط جهاز شجرة مورس: انقر للنقطة واضغط مطولاً للشرطة وشاهد الحروف تضيء على الشجرة.",
+    "detailedDescEn": "Inspired by pocket Morse-tree hardware, this app turns learning Morse code into an immediate visual path rather than rote memorisation. Every letter sits on a circle (dot) or bar (dash) branching from the antenna; as you key, partial paths glow yellow and completed letters flash.\n\nThe primary Flutter Android app (shipped with a ready-to-install APK) features Sandbox, Practice (20 sentences with mistake counting and path hints), and Timed modes (Easy, Medium, Hard with streak tracking) across three keying speeds. A zero-dependency single-file HTML web edition and an earlier React Native (Expo) prototype are included as well.",
+    "detailedDescAr": "مستوحى من أجهزة شجرة مورس، يحوّل هذا التطبيق تعلّم مورس إلى مسار بصري فوري بدلاً من الحفظ الصم. يجلس كل حرف على دائرة (نقطة) أو خط (شرطة) يتفرع من الهوائي، ومع النقر يضيء المسار بالأصفر ويومض الحرف المكتمل.\n\nيضم تطبيق Flutter الرئيسي (مع ملف APK جاهز) أوضاع التجربة الحرة، والتدريب (20 جملة مع تلميحات المسار)، والتحدي المؤقت (ثلاث صعوبات مع عدّاد السلاسل) وثلاث سرعات، إلى جانب نسخة ويب بملف HTML واحد ونموذج Expo أولي.",
+    "highlightsEn": [
+      "Custom-painted interactive Morse tree with live glowing path and blue training hints",
+      "Sandbox, Practice and Timed streak modes across Slow, Normal and Fast speeds",
+      "Compiled Flutter Android APK alongside a zero-install HTML5 web version"
+    ],
+    "highlightsAr": [
+      "شجرة مورس مرسومة برمجياً مع إضاءة المسار الحي وتلميحات التدريب",
+      "أوضاع التجربة الحرة والتدريب والتحدي المؤقت بثلاث سرعات مختلفة",
+      "نسخة Android APK مبنية بـ Flutter إضافة إلى صفحة ويب دون تثبيت"
+    ],
+    "roleEn": "Solo project: UI design, Morse tree visualiser, timing codec, Flutter APK and web edition.",
+    "roleAr": "مشروع فردي: تصميم الواجهة، ومجسّم شجرة مورس، ومحرك التوقيت، وتطبيق Flutter ونسخة الويب.",
+    "tags": [
+      "Mobile",
+      "Game"
+    ],
+    "tech": [
+      "Flutter",
+      "Dart",
+      "HTML5",
+      "JavaScript",
+      "React Native",
+      "Expo"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "cyber-rail",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Cyber Rail: 3D On-Rails Shooter",
+    "titleAr": "Cyber Rail: لعبة تصويب ثلاثية الأبعاد على مسار",
+    "shortDescEn": "A 10-stage Three.js neon rail-shooter with upgradeable weapons, magnetic shield deflection, an interactive tutorial and server-replayed anti-cheat scoring.",
+    "shortDescAr": "لعبة تصويب ثلاثية الأبعاد من 10 مراحل بـ Three.js مع أسلحة قابلة للترقية ودرع مغناطيسي عاكس للطلقات وتدريب تفاعلي وتحقق ضد الغش على الخادم.",
+    "detailedDescEn": "Built with zero-bundler Three.js and a FastAPI + SQLite backend, Cyber Rail sends the camera flying along a CatmullRomCurve3 spline through a procedural neon trench and skyline across 10 escalating stages. Pre-allocated object pools keep lasers and rare enemy drones (double-damage red, double-points gold, medkit-drop black) running smoothly.\n\nPlayers unlock and upgrade four weapons (Pistol, Shotgun, SMG, Railgun), hold Space for a magnetic shield that reflects enemy bolts back for 4× damage, or fire EMP grenades. A 12-step interactive tutorial teaches every mechanic on the live engine, while FastAPI replays every submitted life from a seeded spawn schedule to verify scores and credits server-side.",
+    "detailedDescAr": "مبنية بـ Three.js وخادم FastAPI وSQLite، تنقل Cyber Rail الكاميرا عبر مسار CatmullRomCurve3 وسط خندق وأفق مستقبلي عبر 10 مراحل متصاعدة، مع تجميع مسبق للكائنات لأداء سلس.\n\nيفتح اللاعبون ويرقّون أربعة أسلحة، ويستخدمون درعاً مغناطيسياً يعكس الطلقات بأربعة أضعاف الضرر، وقنابل EMP. وتضم اللعبة تدريباً تفاعلياً من 12 خطوة، بينما يعيد الخادم محاكاة كل جولة من البذرة السرية لمنع التلاعب بالنتائج.",
+    "highlightsEn": [
+      "CatmullRomCurve3 rail camera with pooled lasers, explosions and rare drone variants",
+      "4 upgradeable weapons, magnetic shot-reflection shield and EMP grenades",
+      "12-step live interactive tutorial and Armory progression",
+      "Authoritative FastAPI replay simulation for anti-cheat score verification"
+    ],
+    "highlightsAr": [
+      "كاميرا على مسار CatmullRomCurve3 مع تجميع مسبق لليزر والطائرات النادرة",
+      "4 أسلحة قابلة للترقية ودرع عاكس للطلقات وقنابل EMP",
+      "تدريب تفاعلي من 12 خطوة ومتجر ترقيات متكامل",
+      "إعادة محاكاة على خادم FastAPI للتحقق من النقاط ومنع الغش"
+    ],
+    "roleEn": "Solo project: 3D rail renderer, pooled combat, procedural WebAudio, tutorial and FastAPI replay backend.",
+    "roleAr": "مشروع فردي: محرك العرض ثلاثي الأبعاد، ونظام القتال، والصوت الإجرائي، وخادم التحقق FastAPI.",
+    "tags": [
+      "Game",
+      "Simulation"
+    ],
+    "tech": [
+      "Three.js",
+      "JavaScript",
+      "FastAPI",
+      "Python",
+      "SQLite",
+      "Web Audio API"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "night-desk",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Night Desk: Paranormal Cold-Case Investigator",
+    "titleAr": "Night Desk: محقق القضايا الغامضة ثلاثي الأبعاد",
+    "shortDescEn": "A 1995 atmospheric 3D detective sim: inspect physical files with a UV flashlight and magnifier, reverse cassette tapes, query a CRT terminal and pin clues on the board.",
+    "shortDescAr": "محاكاة تحقيق ثلاثية الأبعاد عام 1995: افحص الملفات بمصباح الأشعة فوق البنفسجية والعدسة المكبّرة، واعكس أشرطة الكاسيت، وابحث في شاشة CRT واربط الأدلة.",
+    "detailedDescEn": "You play the night clerk in Hollow Creek P.D.'s Cold Case Annex, sitting at the desk of a detective who vanished two years earlier. Built with Three.js custom shaders and FastAPI, every clue lives on the desk: papers with hidden UV-ink notes and micro-print, a cassette deck that compiles voice lines and plays audio in reverse, a CRT police-database terminal and an evidence pinboard.\n\nCases are defined in JSON (the flagship \"Knocking on Ashgrove Lane\" mystery plus a procedural case generator), while solutions, passwords and pinboard deductions stay strictly on the server. Solving cases unlocks five personal tapes from the missing detective leading to a finale, accompanied by a scripted paranormal presence.",
+    "detailedDescAr": "تتولى المناوبة الليلية في قسم القضايا المجمّدة عام 1995 على مكتب محققة اختفت قبل عامين. بُنيت اللعبة بمظللات Three.js مخصصة وFastAPI: أوراق تحمل ملاحظات بحبر الأشعة فوق البنفسجية، ومسجّل كاسيت يعكس الصوت ليكشف همسات مخفية، وشاشة CRT لقاعدة بيانات الشرطة، ولوحة دبابيس للأدلة.\n\nتُعرَّف القضايا بملفات JSON مع مولّد قضايا إجرائي، بينما تبقى الحلول وكلمات المرور على الخادم فقط، وتفتح كل قضية محلولة أشرطة شخصية تقود إلى النهاية.",
+    "highlightsEn": [
+      "Custom UV-ink and CRT monitor shaders alongside a zoomable magnifier lens",
+      "WebAudio cassette deck supporting reverse playback, speed control and voice synthesis",
+      "Hand-crafted flagship mystery plus a procedural cold-case generator",
+      "Server-verified pinboard deductions and 5 unlockable narrative tapes"
+    ],
+    "highlightsAr": [
+      "مظللات مخصصة للحبر السري وشاشة CRT مع عدسة تكبير تفاعلية",
+      "مسجل كاسيت بـ WebAudio يدعم التشغيل العكسي وتغيير السرعة",
+      "قضية رئيسية مكتوبة يدوياً إضافة إلى مولّد قضايا إجرائي",
+      "تحقق خادمي من استنتاجات لوحة الأدلة و5 أشرطة قصة قابلة للفتح"
+    ],
+    "roleEn": "Solo project: 3D office, custom shaders, audio tape compiler, procedural case generator and FastAPI server.",
+    "roleAr": "مشروع فردي: المكتب ثلاثي الأبعاد، والمظللات المخصصة، ومحرك الأشرطة، ومولّد القضايا وخادم FastAPI.",
+    "tags": [
+      "Game",
+      "Simulation"
+    ],
+    "tech": [
+      "Three.js",
+      "JavaScript",
+      "FastAPI",
+      "Python",
+      "SQLite",
+      "Web Audio API",
+      "Custom Shaders"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "snipers-perch",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Sniper's Perch: Observation & Ballistics",
+    "titleAr": "Sniper's Perch: لعبة المراقبة والمقذوفات ثلاثية الأبعاد",
+    "shortDescEn": "Spot a target in a bustling Three.js InstancedMesh plaza from staged intel, account for crowd panic and bullet flight time, with server-replayed ballistics.",
+    "shortDescAr": "حدد الهدف وسط حشد ثلاثي الأبعاد عبر معلومات استخباراتية متدرجة، مع محاكاة ذعر الحشود وزمن طيران الرصاصة وإعادة التحقق الباليستي على الخادم.",
+    "detailedDescEn": "Watching a busy 3D plaza from a rooftop perch, players receive three staged intel drops (0 s, 15 s, 30 s) that narrow down guaranteed look-alike decoys using visual traits, behaviour clues (phone calls, watch checks, waving) and live appearance updates. Higher missions introduce bodyguards and illuminated night ops.\n\nCrowds render efficiently via Three.js InstancedMesh following deterministic server schedules. Players zoom 3×–14×, hold breath to steady sway, unlock Thermal Scope and Focus upgrades, and lead moving targets for 600–900 m/s bullet flight. Every shot and panic reroute is replayed server-side against head, torso and leg hitboxes.",
+    "detailedDescAr": "من فوق سطح مطل على ساحة ثلاثية الأبعاد مزدحمة، تصل المعلومات الاستخباراتية على ثلاث مراحل لتضييق الخيارات وسط أشباه مضللين، مع دلائل سلوكية وتغييرات مظهر وحراس شخصيين ومهام ليلية.\n\nتُعرض الحشود بكفاءة عبر InstancedMesh وفق جداول حتمية. يقرّب اللاعب المنظار حتى 14×، ويكتم أنفاسه لتثبيت التصويب، مع ترقيات المنظار الحراري وتباطؤ الزمن، بينما يعيد الخادم تتبع كل طلقة بدقة ضد مناطق الإصابة.",
+    "highlightsEn": [
+      "InstancedMesh crowds with deterministic walking schedules and panic rerouting",
+      "3-stage intel system with behaviour clues, accessory swaps, bodyguards and night missions",
+      "3×–14× scope magnification, breath hold, Thermal view, Focus slow-mo and 10-step range",
+      "Server-replayed 3D ballistics tracing bullet flight against head/torso/leg hitboxes"
+    ],
+    "highlightsAr": [
+      "حشود InstancedMesh بجداول حركة حتمية ورد فعل ذعر جماعي",
+      "معلومات على 3 مراحل مع دلائل سلوكية وحراس شخصيين ومهام ليلية",
+      "تقريب 3×–14×، وكتم النفس، ومنظار حراري، وتباطؤ الزمن، وميدان تدريب",
+      "تتبع باليستي ثلاثي الأبعاد على الخادم لمناطق الرأس والجذع والأرجل"
+    ],
+    "roleEn": "Solo project: InstancedMesh crowd renderer, mirrored client/server ballistics, AI schedules and FastAPI backend.",
+    "roleAr": "مشروع فردي: عرض الحشود، ومنطق المقذوفات المتطابق بين العميل والخادم، وخادم FastAPI.",
+    "tags": [
+      "Game",
+      "Simulation"
+    ],
+    "tech": [
+      "Three.js",
+      "JavaScript",
+      "FastAPI",
+      "Python",
+      "SQLite",
+      "InstancedMesh"
+    ],
+    "mainImg": "",
+    "gallery": [],
+    "video": ""
+  },
+  {
+    "id": "five-more-minutes",
+    "featured": false,
+    "type": "personal",
+    "year": "2026",
+    "titleEn": "Five More Minutes: Time-Loop Cottage Puzzle",
+    "titleAr": "خمس دقائق أخرى: لغز الحلقة الزمنية ثلاثي الأبعاد",
+    "shortDescEn": "A cozy first-person Three.js puzzle set in a repeating 5-minute cottage loop: track timed events, start slow mechanisms early and carry notes across resets.",
+    "shortDescAr": "لعبة ألغاز هادئة بمنظور الشخص الأول في كوخ يتكرر كل 5 دقائق: راقب الأحداث المؤقتة وفعّل الآليات البطيئة مبكراً واحمل ملاحظاتك عبر الحلقات.",
+    "detailedDescEn": "After winding Great-Aunt Edie's brass cuckoo clock, the 3-room cottage snaps back to 4:55 PM every five minutes. Players explore the living room, kitchen and workshop to gather a 4-digit stop code before the loop resets.\n\nEach loop blends timed events (radio broadcasts, lamp timers revealing ceiling glow stars, Edie's cat Biscuit on changing routes), slow mechanisms that must be started early (a 90-second kettle steaming a window digit, a 2-minute blooming plant), and cottage changes on Loops 2–4. A persistent journal and a sticky note left for your future self survive resets, with daily seeded leaderboards and an Against-the-Clock mode.",
+    "detailedDescAr": "بعد تدوير ساعة الوقواق النحاسية، يعود الكوخ المكون من ثلاث غرف إلى الساعة 4:55 كل خمس دقائق، وعلى اللاعب استكشاف الغرف واستنتاج رمز الإيقاف الرباعي.\n\nتمزج كل حلقة بين أحداث مؤقتة (البث الإذاعي، ومصباح يكشف نجوم السقف، ومسارات القطة Biscuit)، وآليات بطيئة تتطلب تشغيلاً مبكراً (غلاية البخار والزهرة)، وتغيرات في الكوخ عبر الحلقات، مع سجل دائم وملاحظة لنسختك القادمة ولوحة صدارة يومية.",
+    "highlightsEn": [
+      "Cozy 3-room 3D cottage built with Kenney Furniture Kit and custom procedural props",
+      "Timed events, 90–120 s slow mechanisms and multi-loop world progression",
+      "Persistent journal, cross-loop note mechanic and server-paused reading clock",
+      "Daily seeded cottage leaderboards plus practice random-seed mode"
+    ],
+    "highlightsAr": [
+      "كوخ ثلاثي الأبعاد من 3 غرف مع مجسمات مخصصة ومسارات حركة",
+      "أحداث مؤقتة وآليات بطيئة وتطورات عبر الحلقات المتتالية",
+      "سجل دائم وملاحظة عبر الحلقات مع إيقاف ساعة الخادم أثناء القراءة",
+      "لوحة صدارة يومية ببذرة موحدة إضافة إلى وضع عشوائي للتدريب"
+    ],
+    "roleEn": "Solo project: 3D cottage world, time-loop state machine, procedural puzzle generator and FastAPI backend.",
+    "roleAr": "مشروع فردي: عالم الكوخ ثلاثي الأبعاد، وآلة حالات الحلقة الزمنية، ومولّد الألغاز وخادم FastAPI.",
+    "tags": [
+      "Game",
+      "Simulation"
+    ],
+    "tech": [
+      "Three.js",
+      "JavaScript",
+      "FastAPI",
+      "Python",
+      "SQLite",
+      "GLTFLoader"
+    ],
+    "mainImg": "",
+    "gallery": [],
     "video": ""
   },
   {
